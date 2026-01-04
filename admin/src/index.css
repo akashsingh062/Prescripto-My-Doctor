@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+@import "tailwindcss";
+
+* {
+  font-family: Outfit;
+}
+
+@theme {
+  --color-primary: #5f6fff;
+}
+
+::-webkit-scrollbar {
+  @apply hidden
+}
+
+.Toastify__toast {
+  font-size: 14px;
+}
+
+@media (max-width: 640px) {
+  .Toastify__toast {
+    width: 90vw;
+    margin: auto;
+    border-radius: 12px;
+  }
+}
